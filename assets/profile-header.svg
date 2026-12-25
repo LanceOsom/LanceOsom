@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220" role="img" aria-labelledby="title desc">
+<title id="title">Lance Apigo</title><desc id="desc">Video editor and open-source toolmaker, Philippines</desc>
+<rect width="1120" height="220" rx="18" fill="#090A0D"/>
+<rect x="1" y="1" width="1118" height="218" rx="17" fill="none" stroke="#343B4E" stroke-width="2"/>
+<path d="M48 48h5v124h-5z" fill="#3CE6A0"/>
+<text x="77" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#3CE6A0" font-weight="600" letter-spacing="2">FILIPINO CREATIVE × TOOLMAKER</text>
+<text x="77" y="126" font-family="Segoe UI,Arial,sans-serif" font-size="52" fill="#E6EAF2" font-weight="650">Lance Apigo</text>
+<text x="79" y="164" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#98A2B3">Video editing. Useful software. Open source.</text>
+<g fill="none" stroke="#232734" stroke-width="1"><path d="M863 43h210M863 88h210M863 132h210M863 177h210"/><rect x="863" y="43" width="210" height="134" rx="10"/></g>
+<path d="M887 89l18 20-18 20 M921 129h37" fill="none" stroke="#3CE6A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1048" cy="66" r="5" fill="#3CE6A0"/>
+</svg>
