@@ -1,4 +1,8 @@
-![Lance Apigo — video editor and open-source toolmaker](assets/profile-header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
+  <img alt="Lance Apigo — video editor and open-source toolmaker" src="assets/profile-header-light.svg">
+</picture>
 
 I’m a video editor and film student in the Philippines. I build free, practical software with AI-assisted development, and test it against real problems.
 
