@@ -4,7 +4,7 @@
   <img alt="Lance Apigo — video editor and open-source toolmaker" src="assets/profile-header-light.svg">
 </picture>
 
-I’m a video editor and film student in the Philippines. I build free, practical software with AI-assisted development, and test it against real problems.
+I’m a remote video editor based in the Philippines. I build free, practical software with AI-assisted development, and test it against real problems.
 
 ## Projects
 
