@@ -10,9 +10,11 @@ I’m a remote video editor based in the Philippines. I build free, practical so
 
 | Project | What it does |
 | --- | --- |
-| [CursorPop](https://github.com/LanceOsom/CursorPop) | Shake your mouse to find the cursor on Windows. [Try it](https://lanceosom.github.io/CursorPop/). |
-| [CommitChisel](https://github.com/LanceOsom/commitchisel) | Local-first Git quality gate and verification toolkit for AI coding agents. Python standard library only. [v0.1.0](https://github.com/LanceOsom/commitchisel/releases/tag/v0.1.0). |
-| [PC05 G7 Pro patcher](https://github.com/LanceOsom/pc05-g7-re-notes) | Unofficial, experimental compatibility tool for the GuliKit Hyperlink 2 and GameSir G7 Pro. Read the firmware risk notice before using it. |
+| [CursorPop](https://github.com/LanceOsom/CursorPop) | Shake your mouse to find the cursor on Windows. [Try it](https://lanceosom.github.io/CursorPop/). <!-- profile-release:cursorpop:begin --> [v1.0.0](https://github.com/LanceOsom/CursorPop/releases/tag/v1.0.0).<!-- profile-release:cursorpop:end --> |
+| [CommitChisel](https://github.com/LanceOsom/commitchisel) | Local-first Git quality gate and verification toolkit for AI coding agents. Python standard library only. <!-- profile-release:commitchisel:begin --> [v0.1.0](https://github.com/LanceOsom/commitchisel/releases/tag/v0.1.0).<!-- profile-release:commitchisel:end --> |
+| [PC05 G7 Pro patcher](https://github.com/LanceOsom/pc05-g7-re-notes) | Unofficial, experimental compatibility tool for the GuliKit Hyperlink 2 and GameSir G7 Pro. Read the firmware risk notice before using it. <!-- profile-release:pc05:begin --><!-- profile-release:pc05:end --> |
+| [AgentUp](https://github.com/LanceOsom/agentup) | Idle-only Windows coding-agent CLI updater with rollback and safe report-only fallbacks. <!-- profile-release:agentup:begin --> [v0.1.0 preview](https://github.com/LanceOsom/agentup/releases/tag/v0.1.0).<!-- profile-release:agentup:end --> |
+| [ButlerWin](https://github.com/LanceOsom/butler-win) | Windows file organizer with preview, undo and a three-hour download cooldown. <!-- profile-release:butler:begin --> [v0.2.0 preview](https://github.com/LanceOsom/butler-win/releases/tag/v0.2.0).<!-- profile-release:butler:end --> |
 
 I care about small tools that solve specific problems, honest tests, and thoughtful interfaces.
 
