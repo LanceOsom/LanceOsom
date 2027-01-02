@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 PROJECTS = {
+    "alon": "LanceOsom/alon",
     "cursorpop": "LanceOsom/CursorPop",
     "commitchisel": "LanceOsom/commitchisel",
     "pc05": "LanceOsom/pc05-g7-re-notes",

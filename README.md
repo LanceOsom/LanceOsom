@@ -10,6 +10,7 @@ I’m a remote video editor based in the Philippines. I build free, practical so
 
 | Project | What it does |
 | --- | --- |
+| <img src="https://raw.githubusercontent.com/LanceOsom/alon/HEAD/assets/logo.svg" width="16" height="16" alt=""> [Alon](https://github.com/LanceOsom/alon) | Experimental small language for pure, checked functions, made for coding agents. Checks take milliseconds, and a separate verifier must agree with the compiler before anything runs. <!-- profile-release:alon:begin --> [v0.3.7 preview](https://github.com/LanceOsom/alon/releases/tag/v0.3.7).<!-- profile-release:alon:end --> |
 | [CursorPop](https://github.com/LanceOsom/CursorPop) | Shake your mouse to find the cursor on Windows. [Try it](https://lanceosom.github.io/CursorPop/). <!-- profile-release:cursorpop:begin --> [v1.0.0](https://github.com/LanceOsom/CursorPop/releases/tag/v1.0.0).<!-- profile-release:cursorpop:end --> |
 | [CommitChisel](https://github.com/LanceOsom/commitchisel) | Local-first Git quality gate and verification toolkit for AI coding agents. Python standard library only. <!-- profile-release:commitchisel:begin --> [v0.1.0](https://github.com/LanceOsom/commitchisel/releases/tag/v0.1.0).<!-- profile-release:commitchisel:end --> |
 | [PC05 G7 Pro patcher](https://github.com/LanceOsom/pc05-g7-re-notes) | Unofficial, experimental compatibility tool for the GuliKit Hyperlink 2 and GameSir G7 Pro. Read the firmware risk notice before using it. <!-- profile-release:pc05:begin --><!-- profile-release:pc05:end --> |
